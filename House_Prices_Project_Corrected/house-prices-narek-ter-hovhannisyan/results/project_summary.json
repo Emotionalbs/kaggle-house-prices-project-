@@ -1,0 +1,44 @@
+{
+  "train_rows": 1460,
+  "test_rows": 1459,
+  "mean_sale_price": 180921.19589041095,
+  "median_sale_price": 163000.0,
+  "saleprice_skew": 1.8828757597682129,
+  "winner_model": "Extra Trees",
+  "best_cv_rmse": 0.1396853267098561,
+  "tuned_ridge_alpha": 100,
+  "submission_file": "submission_extra_trees.csv",
+  "kaggle_status": "not submitted; upload and screenshot required",
+  "tuned_numeric_ridge_cv_rmse": 0.15988760622985754,
+  "best_cv_rmse_std": 0.013895789872341,
+  "cv_method": "5-fold KFold shuffle=True random_state=42, RMSE on log1p SalePrice",
+  "cv_models": {
+    "Dummy median": {
+      "mean_rmse": 0.39967588846850527,
+      "std_rmse": 0.023957716522600075
+    },
+    "Ridge": {
+      "mean_rmse": 0.1471182817313003,
+      "std_rmse": 0.0398014898126942
+    },
+    "Random Forest": {
+      "mean_rmse": 0.1418037116752051,
+      "std_rmse": 0.0181237779303163
+    },
+    "Extra Trees": {
+      "mean_rmse": 0.1396853267098561,
+      "std_rmse": 0.013895789872341
+    },
+    "Gradient Boosting": {
+      "mean_rmse": 0.154005798361782,
+      "std_rmse": 0.0144332418289196
+    }
+  },
+  "numeric_only_ridge_best_alpha": 100,
+  "numeric_only_ridge_cv_rmse": 0.15988760622985754,
+  "oof_diagnostics": {
+    "oof_rmse_log": 0.14037479643517026,
+    "oof_mean_absolute_log_error": 0.09258778121005097,
+    "n_oof_rows": 1460
+  }
+}
